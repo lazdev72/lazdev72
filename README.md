@@ -5,7 +5,7 @@ Computer Engineering student at **UPC** (Universitat Politècnica de Catalunya),
 started at a hackathon or as a side project I couldn't stop thinking about.
 
 - 🎓 Studying Computer Engineering at UPC
-- 🏆 Winner of **HackEPS 2026**
+- 🏆 Winner of **HackEPS 2026** Jetbrains challenge
 - ⚽ Building football analytics models in my free time
 - 🚀 Always looking for the next hackathon. If you're putting a team together, reach out!
 
@@ -40,4 +40,4 @@ evaluation on later seasons only, and Segunda División history for promoted tea
 ## 📫 Get in touch
 
 Open to hackathon teams, internships and interesting side projects. Feel free to open an issue on
-any of my repos or reach out here on GitHub.
+any of my repos or reach out here on GitHub or contact me by email: laztral72@gmail.com
