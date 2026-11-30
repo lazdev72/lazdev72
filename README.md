@@ -62,5 +62,10 @@ An AI tutor for practicing Cangur-style math problems, built for the Qualcomm ch
 
 ## 📫 Get in touch
 
-Open to hackathon teams, internships and interesting side projects. Feel free to open an issue on
-any of my repos or reach out here on GitHub.
+Open to hackathon teams, internships and interesting side projects. Feel free to reach out:
+
+[![Email](https://img.shields.io/badge/Email-laztral72%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:laztral72@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Lastra%20Pi%C3%B1ero-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-lastra-pi%C3%B1ero-0543b5414/)
+
+- 📧 **Email:** [laztral72@gmail.com](mailto:laztral72@gmail.com)
+- 💼 **LinkedIn:** [David Lastra Piñero](https://www.linkedin.com/in/david-lastra-pi%C3%B1ero-0543b5414/)
