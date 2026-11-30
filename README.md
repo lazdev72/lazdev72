@@ -5,7 +5,7 @@ Computer Engineering student at **UPC** (Universitat Politècnica de Catalunya),
 started at a hackathon or as a side project I couldn't stop thinking about.
 
 - 🎓 Studying Computer Engineering at UPC
-- 🏆 Winner of **HackEPS 2026** Jetbrains challenge
+- 🏆 Winner of **HackEPS 2026**
 - ⚽ Building football analytics models in my free time
 - 🚀 Always looking for the next hackathon. If you're putting a team together, reach out!
 
@@ -13,8 +13,8 @@ started at a hackathon or as a side project I couldn't stop thinking about.
 
 | Event | Project | What we built | Result |
 | --- | --- | --- | --- |
-| **HackEPS 2026** · JetBrains challenge | [Codey](https://github.com/subils/Codey) | A Kahoot-style coding class: the teacher picks the topic, students solve problems with Scratch-like blocks while seeing the Python, and AI gives hints (never the answer) while a live heatmap shows how the class is doing. [Live demo](https://codey-alpha.vercel.app) | 🥇 **Winner** |
-| **Datathon 2026** · Qualcomm challenge | [Mathey](https://github.com/17Sam/Mathey-Datathon2026) | An offline AI tutor for Cangur-style math problems, running locally on an Arduino with small LLMs. It guides you with hints instead of giving away the answer and shows its state on the LED matrix. | Team *The Rookies* |
+| **HackEPS 2026** · JetBrains challenge | [Codey](https://github.com/subils/Codey) | A live coding class where students learn Python with blocks and get AI hints. [Live demo](https://codey-alpha.vercel.app) | 🥇 **Winner** |
+| **Datathon 2026** · Qualcomm challenge | [Mathey](https://github.com/17Sam/Mathey-Datathon2026) | An offline AI math tutor running on an Arduino. | Team *The Rookies* |
 
 I really enjoy the hackathon format: a hard problem, a small team and very little time. I plan to keep
 competing, so expect this table to grow.
@@ -25,6 +25,29 @@ competing, so expect this table to grow.
 Probabilistic prediction of LaLiga match outcomes (home win / draw / away win) with a hybrid
 **Elo + Poisson** model. It has a chronological feature pipeline with no data leakage,
 evaluation on later seasons only, and Segunda División history for promoted teams.
+
+### [Codey](https://github.com/subils/Codey) · 🥇 HackEPS 2026 winner · team project
+*Built with [@subils](https://github.com/subils), [@palou45](https://github.com/palou45) and [@AlexMT-dev](https://github.com/AlexMT-dev).*
+
+A live, Kahoot-style programming class with no logins, built for the JetBrains *No code / Low code* challenge.
+- The **teacher** picks the topic (variables, conditionals or loops), and AI chooses problems from a curated bank.
+- **Students** solve them by snapping together Scratch-like blocks while seeing the Python they generate, or by explaining code line by line.
+- After 3 wrong blocks in a row the AI gives a **hint, never the solution**.
+- A **live heatmap** shows the teacher how the class is doing. The AI recommends what to reinforce, but the teacher decides.
+- Ends each session with a "Codey Wrapped" summary.
+
+**Stack:** Next.js · React · TypeScript · Tailwind · Supabase · Blockly · OpenAI API · Vercel. [Try the live demo →](https://codey-alpha.vercel.app)
+
+### [Mathey](https://github.com/17Sam/Mathey-Datathon2026) · Datathon 2026 · team project
+*Built as team The Rookies with [@17Sam](https://github.com/17Sam), [@subils](https://github.com/subils) and [@AlexMT-dev](https://github.com/AlexMT-dev).*
+
+An AI tutor for practicing Cangur-style math problems, built for the Qualcomm challenge.
+- **Fully offline:** the AI runs locally on an **Arduino** board (Qwen3.5-0.8B plus a bge-small embedding model), so no internet connection is needed.
+- **Hint-based learning:** it guides students toward the answer instead of revealing it, so they actually understand the problem.
+- **Local web app:** it serves a clean interface for chatting with Mathey.
+- **LED matrix feedback:** the board's LED matrix shows whether Mathey is ready, thinking or loading.
+
+**Stack:** Python · local LLMs · Arduino · HTML/JS.
 
 ## 🧰 Tech I work with
 
@@ -40,4 +63,4 @@ evaluation on later seasons only, and Segunda División history for promoted tea
 ## 📫 Get in touch
 
 Open to hackathon teams, internships and interesting side projects. Feel free to open an issue on
-any of my repos or reach out here on GitHub or contact me by email: laztral72@gmail.com
+any of my repos or reach out here on GitHub.
