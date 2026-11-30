@@ -5,7 +5,7 @@ Computer Engineering student at **UPC** (Universitat Politècnica de Catalunya),
 started at a hackathon or as a side project I couldn't stop thinking about.
 
 - 🎓 Studying Computer Engineering at UPC
-- 🏆 Winner of **HackEPS 2026**
+- 🏆 Winner of the **JetBrains challenge at HackEPS 2026**
 - ⚽ Building football analytics models in my free time
 - 🚀 Always looking for the next hackathon. If you're putting a team together, reach out!
 
@@ -13,7 +13,7 @@ started at a hackathon or as a side project I couldn't stop thinking about.
 
 | Event | Project | What we built | Result |
 | --- | --- | --- | --- |
-| **HackEPS 2026** · JetBrains challenge | [Codey](https://github.com/subils/Codey) | A live coding class where students learn Python with blocks and get AI hints. [Live demo](https://codey-alpha.vercel.app) | 🥇 **Winner** |
+| **HackEPS 2026** · JetBrains challenge | [Codey](https://github.com/subils/Codey) | A live coding class where students learn Python with blocks and get AI hints. [Live demo](https://codey-alpha.vercel.app) | 🥇 **JetBrains challenge winner** |
 | **Datathon 2026** · Qualcomm challenge | [Mathey](https://github.com/17Sam/Mathey-Datathon2026) | An offline AI math tutor running on an Arduino. | Team *The Rookies* |
 
 I really enjoy the hackathon format: a hard problem, a small team and very little time. I plan to keep
@@ -26,7 +26,7 @@ Probabilistic prediction of LaLiga match outcomes (home win / draw / away win) w
 **Elo + Poisson** model. It has a chronological feature pipeline with no data leakage,
 evaluation on later seasons only, and Segunda División history for promoted teams.
 
-### [Codey](https://github.com/subils/Codey) · 🥇 HackEPS 2026 winner · team project
+### [Codey](https://github.com/subils/Codey) · 🥇 JetBrains challenge winner, HackEPS 2026 · team project
 *Built with [@subils](https://github.com/subils), [@palou45](https://github.com/palou45) and [@AlexMT-dev](https://github.com/AlexMT-dev).*
 
 A live, Kahoot-style programming class with no logins, built for the JetBrains *No code / Low code* challenge.
